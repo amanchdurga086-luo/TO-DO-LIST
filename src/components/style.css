@@ -1,0 +1,144 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#00043a;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.main-div{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.child-div{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+figure{
+    text-align:center;
+}
+
+figure img{
+    width:80px;
+    margin-bottom:15px;
+}
+
+figcaption{
+    color:white;
+    font-size:30px;
+    margin-bottom:25px;
+}
+
+/* Input Section */
+
+.addItems{
+    width:450px;
+    height:50px;
+    background:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    border-radius:4px;
+    overflow:hidden;
+    margin-bottom:25px;
+}
+
+.form-control{
+    flex:1;
+    height:100%;
+    border:none;
+    outline:none;
+    padding:0 15px;
+    font-size:18px;
+}
+
+.add-btn{
+    font-size:24px;
+    color:#555;
+    cursor:pointer;
+    padding:0 18px;
+}
+
+/* Todo Item */
+
+.showItems{
+    width:450px;
+}
+
+.eachItem{
+    background:#5b2ee8;
+    color:white;
+    min-height:50px;
+    border-radius:4px;
+    display:flex;
+    align-items:center;
+    margin-bottom:20px;
+    padding:0 15px;
+}
+
+.eachItem h3{
+    flex:1;
+    font-size:18px;
+    font-weight:500;
+}
+
+.eachItem .add-btn{
+    color:white;
+    margin-left:15px;
+    transition:0.3s;
+}
+
+.eachItem .add-btn:hover{
+    transform:scale(1.2);
+}
+
+/* Button */
+
+.btn-effect04{
+    position:relative;
+    overflow:hidden;
+    background:white;
+    border:2px solid #333;
+    padding:15px 45px;
+    cursor:pointer;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    margin:auto;
+    display:block;
+}
+
+.btn-effect04 span{
+    display:block;
+    transition:0.3s ease;
+}
+
+.btn-effect04::before{
+    content:attr(data-sm-link-text);
+    position:absolute;
+    width:100%;
+    left:0;
+    top:100%;
+    text-align:center;
+    transition:0.3s ease;
+}
+
+.btn-effect04:hover span{
+    transform:translateY(-200%);
+}
+
+.btn-effect04:hover::before{
+    top:50%;
+    transform:translateY(-50%);
+}
